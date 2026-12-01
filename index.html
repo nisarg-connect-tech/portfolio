@@ -38,39 +38,71 @@
 
   <section class="hero" id="home">
     <div class="container">
-      <div class="hero-badge reveal">
-        <span class="badge badge-open">Open to Work</span>
-        <span class="badge badge-soft">Available for Remote &amp; International Roles</span>
-      </div>
+      <div class="hero-layout">
+        <div class="hero-copy">
+          <div class="hero-badge reveal">
+            <span class="badge badge-open">Open to Work</span>
+            <span class="badge badge-soft">Remote · Pan India · International</span>
+          </div>
 
-      <h1 class="hero-name reveal">Nisarg Parekh</h1>
-      <p class="hero-role reveal">Senior Software Engineer — Backend &amp; Frontend (Odoo)</p>
+          <p class="hero-eyebrow reveal">Senior Software Engineer · Odoo</p>
+          <h1 class="hero-name reveal">Nisarg Parekh</h1>
+          <h2 class="hero-headline reveal">
+            Engineering connected<br>
+            <span class="gradient-text">business systems.</span>
+          </h2>
 
-      <h2 class="hero-headline reveal">
-        Turning complex business workflows into<br>
-        <span class="gradient-text">reliable ERP software.</span>
-      </h2>
+          <p class="hero-lead reveal">
+            6+ years building custom Odoo solutions — from architecture and integrations to migration and deployment.
+            I also work with a specialist team across digital marketing and SEO.
+          </p>
 
-      <p class="hero-lead reveal">
-        With over <strong>6 years of experience</strong>, I specialize in custom Odoo development from
-        <strong>v10 to v20</strong> — building dynamic modules, architecting migrations, integrating APIs
-        and designing clean user interfaces that keep businesses running smoothly.
-      </p>
+          <div class="hero-meta reveal">
+            <span class="meta-item">Gandhinagar, Gujarat, India</span>
+            <span class="meta-sep">•</span>
+            <span class="meta-item">25+ projects delivered</span>
+          </div>
 
-      <div class="hero-meta reveal">
-        <span class="meta-item">Gandhinagar, Gujarat, India</span>
-        <span class="meta-sep">•</span>
-        <span class="meta-item">Open to Full-Time, Contract &amp; Consulting Roles</span>
-        <span class="meta-sep">•</span>
-        <span class="meta-item"><a href="mailto:nisargparekh1999@gmail.com">nisargparekh1999@gmail.com</a></span>
-        <span class="meta-sep">•</span>
-        <span class="meta-item"><a href="mailto:nisarg.parekh.connect@gmail.com">nisarg.parekh.connect@gmail.com</a></span>
-      </div>
+          <div class="hero-actions reveal">
+            <a href="#projects" class="btn btn-primary">Explore Selected Work</a>
+            <a href="Nisarg_Parekh_5.7yrs_Odoo.pdf" download class="btn btn-ghost">Download Resume</a>
+          </div>
+        </div>
 
-      <div class="hero-actions reveal">
-        <a href="Nisarg_Parekh_5.7yrs_Odoo.pdf" download class="btn btn-primary">Download Resume</a>
-        <a href="#projects" class="btn btn-ghost">View Portfolio</a>
-        <a href="https://www.linkedin.com/in/nisarg-parekh-2606/" target="_blank" rel="noopener" class="btn btn-ghost">LinkedIn</a>
+        <aside class="hero-network reveal" aria-label="Interactive systems map">
+          <div class="network-topline">
+            <span class="network-kicker">Interactive systems map</span>
+            <span class="network-status"><span></span> Explore a capability</span>
+          </div>
+          <div class="network-scene">
+            <canvas id="systemsCanvas" aria-hidden="true"></canvas>
+            <svg class="network-fallback" viewBox="0 0 500 340" aria-hidden="true" focusable="false">
+              <g class="network-fallback-lines" stroke="currentColor" stroke-width="1.5" fill="none">
+                <path d="M62 130 130 73 222 137 304 67 397 122 446 191 348 259 244 245 151 267 70 204 62 130 M130 73 304 67 M130 73 222 137 M222 137 304 67 M222 137 244 245 M222 137 270 162 M304 67 397 122 M304 67 270 162 M397 122 446 191 M397 122 348 259 M397 122 270 162 M446 191 348 259 M348 259 244 245 M244 245 151 267 M244 245 270 162 M151 267 70 204 M70 204 270 162" />
+              </g>
+              <g class="network-fallback-nodes">
+                <circle data-node-index="0" cx="62" cy="130" r="7"/><circle data-node-index="1" cx="130" cy="73" r="7"/>
+                <circle data-node-index="2" cx="222" cy="137" r="7"/><circle data-node-index="3" cx="304" cy="67" r="7"/>
+                <circle data-node-index="4" cx="397" cy="122" r="7"/><circle data-node-index="5" cx="446" cy="191" r="7"/>
+                <circle data-node-index="6" cx="348" cy="259" r="7"/><circle data-node-index="7" cx="244" cy="245" r="7"/>
+                <circle data-node-index="8" cx="151" cy="267" r="7"/><circle data-node-index="9" cx="70" cy="204" r="7"/>
+                <circle class="core" data-node-index="10" cx="270" cy="162" r="16"/>
+              </g>
+            </svg>
+            <div class="network-caption" aria-live="polite">
+              <span class="network-caption-label">SYSTEMS THINKING</span>
+              <strong id="networkTitle">Connected workflows</strong>
+              <span id="networkDescription">Select a capability to see how the pieces connect.</span>
+            </div>
+          </div>
+          <div class="network-controls" aria-label="Explore system capabilities">
+            <button type="button" class="network-control active" data-node="odoo" aria-pressed="true">Odoo</button>
+            <button type="button" class="network-control" data-node="integrations" aria-pressed="false">Integrations</button>
+            <button type="button" class="network-control" data-node="data" aria-pressed="false">Data &amp; migration</button>
+            <button type="button" class="network-control" data-node="growth" aria-pressed="false">Digital growth</button>
+          </div>
+          <p class="network-hint">Select a capability to explore</p>
+        </aside>
       </div>
 
       <div class="version-strip reveal">
@@ -388,6 +420,26 @@
       </div>
 
       <div class="projects-grid">
+        <article class="card project-card reveal">
+          <div class="project-head">
+            <div>
+              <h3 class="card-title">Group-Wide Odoo Migration</h3>
+              <p class="project-role">Migration Planning &amp; Technical Delivery</p>
+            </div>
+            <span class="version-badge">v12 EE → v18 EE</span>
+          </div>
+          <p class="card-desc">Enterprise migration for a UAE group working across gas and electricity services, spanning 280+ custom modules and a multi-company system with 100+ companies.</p>
+          <ul class="project-bullets">
+            <li>Designed the module migration plan from legacy Odoo 12 Enterprise to Odoo 18 Enterprise</li>
+            <li>Connected and corrected custom module flows so interdependent workflows functioned together</li>
+            <li>Maintained data integrity and aligned the new system's behavior with the legacy system as closely as possible</li>
+            <li>Validated multi-company scenarios against the group's operational requirements</li>
+          </ul>
+          <div class="tag-row">
+            <span class="tag">Odoo Enterprise</span><span class="tag">Module Migration</span><span class="tag">Multi-Company</span><span class="tag">Data Integrity</span>
+          </div>
+        </article>
+
         <article class="card project-card reveal">
           <div class="project-head">
             <div>
@@ -918,5 +970,6 @@
   </footer>
 
   <script src="script.js"></script>
+  <script type="module" src="three-scene.js"></script>
 </body>
 </html>
